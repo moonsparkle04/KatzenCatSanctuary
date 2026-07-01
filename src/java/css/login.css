@@ -1,0 +1,219 @@
+ body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to right, #f9fdf5, #fefbef);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-container {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      width: 350px;
+      text-align: center;
+    }
+
+    .login-container img {
+      width: 80px;
+      height: 80px;
+      background-color: #c5e1a5;
+      border-radius: 50%;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #4f7942;
+      margin-bottom: 25px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #d6e6c3;
+      border-radius: 8px;
+      background-color: #f5f9ee;
+      font-size: 14px;
+      color: #333;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #aed581;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #aed581;
+      border: none;
+      border-radius: 8px;
+      color: #2e7d32;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #9ccc65;
+    }
+
+    .register-link {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #4f7942;
+    }
+
+    .register-link a {
+      color: #aed581;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .register-link a:hover {
+      text-decoration: underline;
+    }
+
+    body {
+    font-family: Arial, sans-serif;
+    background: #fdfbe6;
+}
+
+.register-container {
+    width: 400px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.register-container h2 {
+    text-align: center;
+    color: #2e6b2f;
+}
+
+.register-container input, .register-container select, .register-container button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.register-container button {
+    background: #b2d8b2;
+    border: none;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background: #a1cfa1;
+}
+
+#message {
+    text-align: center;
+    color: red;
+    margin-top: 10px;
+}
+
+/* style.css */
+
+/* 1. Basic Page Reset and Background */
+.body_register {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9fbf2; /* Light cream/yellowish background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* 2. Container Card */
+.register {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* 3. Typography */
+.register_h2 {
+    color: #2d4a22; /* Dark forest green */
+    margin-bottom: 5px;
+}
+
+.register_p {
+    color: #6a8c5d; /* Muted green */
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* 4. Form Layout */
+.register_form {
+    text-align: left; /* Labels should be left-aligned */
+}
+
+.register_label {
+    display: block;
+    font-weight: 600;
+    color: #2d4a22;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* 5. Inputs and Select Dropdown */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background-color: #fdfdfd;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    font-size: 14px;
+    color: #333;
+}
+
+/* Change focus color */
+input:focus, select:focus {
+    outline: none;
+    border-color: #a3c9a8;
+    background-color: #fff;
+}
+
+/* 6. The Submit Button */
+.register_button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #a3c9a8; /* Sage green from your image */
+    color: #2d4a22;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.register_button[type="submit"]:hover {
+    background-color: #8eb894;
+}

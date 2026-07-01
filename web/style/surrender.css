@@ -1,0 +1,344 @@
+/* =========================
+   GLOBAL THEME
+========================= */
+:root {
+    --primary-green: #5a8f5a;
+    --light-green: #eef7ea;
+    --border-green: #d6e8d0;
+    --text-dark: #2f3e2f;
+    --text-muted: #6b7f6b;
+    --danger: #d9534f;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #white;
+    color: black;
+    padding: 20px;
+}
+
+/* =========================
+   SECTION CONTAINERS
+========================= */
+.list-container,
+.container {
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h2 {
+    margin-top: 0;
+    color: var(--primary-green);
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+/* =========================
+   MY SURRENDER APPLICATIONS
+========================= */
+.application-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.application-card {
+    border: 1px solid var(--border-green);
+    border-radius: 12px;
+    padding: 18px;
+    background: var(--light-green);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.application-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.card-header strong {
+    font-size: 1.1rem;
+}
+
+.status {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: #fff3cd;
+    color: #856404;
+    font-weight: 600;
+}
+
+.status.pending {
+    background: #fff3cd;
+}
+
+.card-body p {
+    margin: 6px 0;
+    font-size: 0.9rem;
+}
+
+/* Delete button */
+.delete-btn {
+    margin-top: 12px;
+    width: 100%;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    background: var(--danger);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.delete-btn:hover {
+    background: #c9302c;
+}
+
+/* Empty message */
+.empty-msg {
+    padding: 15px;
+    background: var(--light-green);
+    border-radius: 10px;
+    color: var(--text-muted);
+}
+
+/* =========================
+   FORM SECTION
+========================= */
+form {
+    margin-top: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 26px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border-green);
+    background: #f6fbf4;
+    font-size: 0.95rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Full width textarea rows */
+.form-group:nth-child(7),
+.form-group:nth-child(8),
+.form-group:nth-child(9),
+.form-group:nth-child(10) {
+    grid-column: span 2;
+}
+
+/* Submit button */
+.submit-btn {
+    grid-column: span 2;
+    margin-top: 25px;
+    padding: 16px;
+    background: #a9d8a2;
+    color: #2f3e2f;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #97c891;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group {
+        grid-column: span 1 !important;
+    }
+}
+
+.section-title {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: var(--primary-green);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logout-btn {
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Navigation Pill Bar */
+nav {
+    background-color: #e9edc9; /* Light sage */
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    padding: 8px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+}
+
+nav a.active {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.btn-cancel {
+    background-color: #e74c3c;   /* red */
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-cancel:hover {
+    background-color: #c0392b;   /* darker red */
+}
+
+.btn-cancel:active {
+    transform: scale(0.97);
+}
+
+.hidden {
+    display: none;
+}
+
+.app-card { 
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    cursor:pointer;
+}
+
+.full-details {
+    margin-top: 10px;
+}
+
+.details-box {
+    background-color: #fcfdfa;
+    border: 1px solid #f2f4ef;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    line-height: 1.6;
+    color: #444;
+}
+
+.drop-zone {
+    height: 150px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+    border: 2px dashed var(--primary-green);
+    border-radius: 15px;
+    background-color: var(--soft-green);
+    transition: 0.3s;
+}
+
+.drop-zone:hover {
+    background-color: #dcf0e5;
+}
+
+.drop-zone__input {
+    display: none;
+}
+
+.btn-primary {
+    background-color: var(--primary-green);
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+/* Style when a file is hovering over the box */
+.drop-zone--over {
+    background-color: #dcf0e5 !important;
+    border: 2px solid var(--primary-green) !important;
+    transform: scale(1.02);
+    transition: 0.2s;
+}

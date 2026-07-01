@@ -1,0 +1,97 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jan 11, 2026, 12:15:14 PM
+    Author     : user-pc
+*/
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffb7d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    background-color: #fbc2eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+h2 { color: #b565a7; margin-bottom: 5px; }
+p { color: #777; font-size: 0.9em; margin-bottom: 25px; }
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 0.85em;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #fff5f0;
+    border-radius: 10px;
+    background-color: #fffaf8;
+    box-sizing: border-box;
+    font-size: 14px;
+    
+}
+
+input:focus {
+    outline: none;
+    border-color: #ffb7d5;
+}
+
+.btn-signin {
+    width: 100%;
+    background-color: #ffb7d5;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.footer-links {
+    margin-top: 20px;
+    font-size: 0.85em;
+    color: #666;
+}
+
+.footer-links a {
+    color: #ffb7d5;
+    text-decoration: none;
+}

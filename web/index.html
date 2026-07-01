@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katzen Cat Sanctuary - Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-pink: #ed9da7;
+            --hover-pink: #e47d94;
+            --light-cream: #fdfdf5;
+            --text-dark: #222222;
+            --text-muted: #666666;
+            --white: #ffffff;
+            --footer-bg: #f9f9f9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- HEADER & NAVBAR --- */
+        header {
+            padding: 20px 0;
+            background-color: var(--white);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .btn-pink {
+            background-color: var(--primary-pink);
+            color: var(--white);
+            padding: 10px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            display: inline-block;
+        }
+
+        .btn-pink:hover {
+            background-color: var(--hover-pink);
+        }
+
+        /* --- HERO SECTION (Landing Page 1) --- */
+        .hero-section {
+            padding: 50px 0;
+            background-color: var(--white);
+        }
+
+        .hero-content {
+            max-width: 700px;
+            margin-bottom: 40px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+        }
+
+        .hero-image-container {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .hero-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* --- SERVICES SECTION (Landing Page 2) --- */
+        .services-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .service-card {
+            background: var(--white);
+        }
+
+        .service-img {
+            width: 100%;
+            height: 280px;
+            border-radius: 12px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* --- DONATION SECTION --- */
+        .donation-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            padding: 40px 0 80px 0;
+        }
+
+        .donation-info h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .donation-type {
+            margin-bottom: 20px;
+        }
+
+        .donation-type h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .donation-type p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .donation-img {
+            width: 100%;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        /* --- FOOTER / CONTACT US (Landing Page 3) --- */
+        footer {
+            background-color: var(--footer-bg);
+            padding: 40px 0;
+            border-top: 1px solid #eeeeee;
+        }
+
+        footer h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-col {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1rem;
+            color: var(--text-dark);
+        }
+
+        .contact-item i {
+            font-size: 1.2rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .donation-container { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+
+        @media (max-width: 600px) {
+            .services-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+            .hero-content h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Katzen Cat Sanctuary</div>
+            <a href="${pageContext.request.contextPath}/login.jsp" class="btn-pink">Login</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Katzen Cat Sanctuary</h1>
+                <p>Katzen Cat Sanctuary is a no-kill and non-profit cat sanctuary with aims to rescue and helps cat that need proper and detailed care such as cats with disabilities and untreatable disease (FIV/FIP/FeV etc).</p>
+                <a href="login.jsp" class="btn-pink">Let's become one of us!</a>
+            </div>
+            <div class="hero-image-container">
+                <img src="${pageContext.request.contextPath}/images/hero-cats.jfif" alt="Two cats looking out of a window">
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">What Katzen do?</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="${pageContext.request.contextPath}/images/surrendering.jfif" alt="Sleeping Cat" class="service-img">
+                    <h3>Surrendering</h3>
+                    <p>Our sanctuary is a safe haven and is currently open for the surrender of cats with illnesses or disabilities.</p>
+                </div>
+                
+                <div class="service-card">
+                    <img src="${pageContext.request.contextPath}/images/adoption.jfif" alt="Cat in enclosure" class="service-img">
+                    <h3>Adoption</h3>
+                    <p>We actively seek compassionate adopters for our disabled and medically fragile residents.</p>
+                </div>
+                
+                <div class="service-card">
+                    <img src="${pageContext.request.contextPath}/images/volunteering.jfif" alt="Volunteer with cat" class="service-img">
+                    <h3>Volunteering</h3>
+                    <p>Become a cat sanctuary volunteer and help us create a safe, loving environment for every feline resident.</p>
+                </div>
+            </div>
+
+            <div class="donation-container">
+                <div class="donation-info">
+                    <h2>We accept donation!</h2>
+                    
+                    <div class="donation-type">
+                        <h4>Cat Care and Cleaning Supplies</h4>
+                        <p>We urgently need donations of cat litter, quality dry/wet food, durable toys, paper towels, and laundry detergent.</p>
+                    </div>
+                    
+                    <div class="donation-type">
+                        <h4>Medical Supplies</h4>
+                        <p>Every dollar makes a difference. Your monetary donation provides the essential funding for general operations, utilities, and running our sanctuary year-round.</p>
+                    </div>
+                    
+                    <div class="donation-type">
+                        <h4>Monetary</h4>
+                        <p>Your continuous financial support empowers us to secure intensive veterinary diagnostics, special prescription diets, and lifesaving medical procedures for special-needs cats.</p>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <a href="login.jsp" class="btn-pink">Donate</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <img src="${pageContext.request.contextPath}/images/donation-kitten.jfif" alt="Kitten needing food" class="donation-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="footer-grid">
+                <div class="contact-col">
+                    <div class="contact-item">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>Sanctuary @ Katzen.org.my</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+017-878 3040</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Kota Damansara, Selangor</span>
+                    </div>
+                </div>
+                
+                <div class="contact-col">
+                    <div class="contact-item">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <span>facebook.com/KatzenCatSanctuary</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>@katzencatsanctuary</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

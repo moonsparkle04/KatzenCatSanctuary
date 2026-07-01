@@ -1,0 +1,142 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 3, 2026, 10:09:25 AM
+    Author     : user-pc
+*/
+
+        root {
+            --dark-green: #2d4d3a;
+            --light-sage: #e1e8d6;
+            --accent-green: #8ba888;
+            --white: #ffffff;
+            --text-gray: #555;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcfcf9;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .profile-card {
+            background: var(--white);
+            width: 100%;
+            max-width: 500px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--light-sage);
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-header i {
+            font-size: 60px;
+            color: var(--dark-green);
+            margin-bottom: 10px;
+        }
+
+        .profile-header h2 {
+            color: var(--dark-green);
+            margin: 0;
+            font-size: 24px;
+        }
+
+        /* Styling for Registration Data (Read-Only) */
+        .readonly-section {
+            background-color: #f9fbf7;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border-left: 5px solid var(--accent-green);
+        }
+
+        .info-group {
+            margin-bottom: 12px;
+        }
+
+        .info-group label {
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            color: var(--accent-green);
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .info-value {
+            font-size: 16px;
+            color: var(--dark-green);
+            font-weight: 500;
+        }
+
+        /* Styling for Form Inputs */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--dark-green);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-sizing: border-box; /* Crucial for padding */
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-green);
+            background-color: #fff;
+        }
+
+        .save-btn {
+            width: 100%;
+            background-color: var(--dark-green);
+            color: var(--dark-green);
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .save-btn:hover {
+            background-color: #1e3326;
+            transform: translateY(-2px);
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-link:hover {
+            color: var(--dark-green);
+        }

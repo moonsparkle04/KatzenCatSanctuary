@@ -1,0 +1,94 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jan 14, 2026, 4:37:58 AM
+    Author     : user-pc
+*/
+:root {
+    --primary-green: #4a7c44;
+    --light-bg: #f9fbf7;
+    --card-border: #e0eadd;
+    --input-bg: #f3f8f1;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    border-bottom: 1px solid #eee;
+}
+
+.logo-section { display: flex; align-items: center; gap: 10px; }
+.logo-icon { background: #d4e4d1; border-radius: 50%; padding: 8px; }
+
+nav {
+    background-color: var(--light-bg);
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+}
+
+nav a { text-decoration: none; color: var(--primary-green); font-weight: 500; }
+.active-tab { background: white; padding: 5px 25px; border-radius: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+
+.container { width: 90%; max-width: 1000px; margin: 20px auto; }
+
+.cat-selection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.cat-card {
+    border: 2px solid var(--card-border);
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cat-card:hover { border-color: var(--primary-green); }
+
+.form-group-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+label { display: block; margin-bottom: 5px; font-weight: 600; color: var(--primary-green); }
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: var(--input-bg);
+    box-sizing: border-box;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #a3cc9c;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #2e4d2a;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.submit-btn:hover { background-color: #92bb8b; }
+
